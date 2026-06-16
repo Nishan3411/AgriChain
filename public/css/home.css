@@ -1,0 +1,249 @@
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    background: url('../img/home-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.hero-content {
+    color: #fff;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-primary {
+    background: #17cf17;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #0fa50f;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background: #f1f1f1;
+}
+
+/* Features */
+.features {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f9fafb;
+}
+
+.features h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    width: 300px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 20px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    background: #17cf17;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #0fa50f;
+}
+
+.success-msg {
+    color: green;
+    font-weight: bold;
+}
+
+
+/* Footer */
+footer {
+    background: #111;
+    padding: 60px 20px 30px;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+footer .max-w-6xl {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+footer .flex {
+    display: flex;
+}
+
+footer .flex-col {
+    flex-direction: column;
+}
+
+footer .md\:flex-row {
+    flex-direction: row;
+}
+
+footer .justify-between {
+    justify-content: space-between;
+}
+
+footer .items-center {
+    align-items: center;
+}
+
+footer .gap-8 {
+    gap: 2rem;
+}
+
+footer .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .footer-logo h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+}
+
+footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+footer nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+footer nav a:hover {
+    color: #fff;
+}
+
+footer .footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+footer .footer-socials a {
+    color: #aaa;
+    transition: color 0.3s ease;
+    display: inline-flex;
+}
+
+footer .footer-socials a:hover {
+    color: #fff;
+}
+
+footer .footer-bottom {
+    margin-top: 2rem;
+    border-top: 1px solid #333;
+    padding-top: 1.5rem;
+    text-align: center;
+}
+
+footer .footer-bottom p {
+    color: #888;
+    font-size: 0.95rem;
+}
+

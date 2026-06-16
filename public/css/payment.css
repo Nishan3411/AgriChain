@@ -1,0 +1,28 @@
+.checkout-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.checkout-box h3 {
+    margin-bottom: 10px;
+}
+.checkout-box p {
+    font-size: 1.1rem;
+    color: #2d3748;
+}
+.checkout-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.checkout-box h3 {
+    margin-bottom: 10px;
+}
+.checkout-box p {
+    font-size: 1.1rem;
+    color: #2d3748;
+}

@@ -1,0 +1,81 @@
+.contact-container {
+    max-width: 800px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #17cf17;
+}
+
+.contact-options {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.contact-options .btn {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.whatsapp {
+    background: #25D366;
+    color: #fff;
+}
+
+.email {
+    background: #0072c6;
+    color: #fff;
+}
+
+.contact-options .btn:hover {
+    opacity: 0.85;
+}
+
+/* Contact Form */
+.contact-form-box {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    background: #17cf17;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #0fa50f;
+}
+
+.success-msg {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
