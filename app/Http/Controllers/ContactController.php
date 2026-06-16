@@ -9,18 +9,16 @@ use Illuminate\Support\Facades\Mail;
 
 class ContactController extends Controller
 {
-    // Show contact page
     public function index()
     {
-        return view('contact'); // contact.blade.php
+        return view('contact');
     }
 
-    // Handle form submission
     public function submit(Request $request)
     {
         $validated = $request->validate([
             'name'    => 'required|string|max:255',
-            'email'   => 'required|email',
+            'email'   => 'required|email|max:255',
             'message' => 'required|string|min:10',
         ]);
 
@@ -29,16 +27,17 @@ class ContactController extends Controller
         try {
             Mail::to('admin@agrichain.com')->send(new ContactFormMail($contact));
         } catch (\Exception $e) {
-            // Fail silently if mail not configured
+            // Keep the form UX stable even when local mail is not configured.
         }
 
         return redirect()->back()->with('success', 'Thank you for contacting us!');
     }
 
-    // Admin view of all messages
     public function messages()
     {
-        $messages = ContactMessage::latest()->get();
+        abort_unless(session('admin_id'), 403);
+
+        $messages = ContactMessage::contactFormMessages()->latest()->get();
         return view('contact-messages', compact('messages'));
     }
 }

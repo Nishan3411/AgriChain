@@ -19,7 +19,7 @@
         @csrf
         <div class="form-group">
             <label>Email</label>
-            <input type="email" name="email" required>
+            <input type="email" name="email" value="{{ old('email') }}" required>
         </div>
 
         <div class="form-group">
@@ -30,15 +30,14 @@
         <div class="form-group">
             <label>Login as:</label>
             <select name="role" required>
-                <option value="farmer">Farmer</option>
-                <option value="consumer">Consumer</option>
-                <option value="admin">Admin</option>
+                <option value="farmer" @selected(old('role') === 'farmer')>Farmer</option>
+                <option value="consumer" @selected(old('role') === 'consumer')>Consumer</option>
+                <option value="admin" @selected(old('role') === 'admin')>Admin</option>
             </select>
         </div>
 
         <button type="submit">Login</button>
     </form>
 
-    <p>Don’t have an account? <a href="{{ route('register.form') }}">Register</a></p>
-<!-- Footer -->
-    @endsection
+    <p>Don't have an account? <a href="{{ route('register.form') }}">Register</a></p>
+@endsection

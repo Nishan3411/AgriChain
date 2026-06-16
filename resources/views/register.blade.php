@@ -38,11 +38,16 @@
         </div>
 
         <div class="form-group">
+            <label>Confirm Password</label>
+            <input type="password" name="password_confirmation" required>
+        </div>
+
+        <div class="form-group">
             <label>Register as:</label>
             <select name="role" required>
-                <option value="farmer">Farmer</option>
-                <option value="consumer">Consumer</option>
-                <option value="admin">Admin</option>
+                <option value="farmer" @selected(old('role') === 'farmer')>Farmer</option>
+                <option value="consumer" @selected(old('role') === 'consumer')>Consumer</option>
+                <option value="admin" @selected(old('role') === 'admin')>Admin</option>
             </select>
         </div>
 
@@ -50,5 +55,4 @@
     </form>
 
     <p>Already have an account? <a href="{{ route('login.form') }}">Login</a></p>
-
-    @endsection
+@endsection

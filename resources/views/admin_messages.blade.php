@@ -10,17 +10,19 @@
             <th>Message</th>
             <th>Date</th>
         </tr>
-        @foreach($messages as $m)
+        @forelse($messages as $message)
             <tr>
-                <td>{{ $m->consumer->name }}</td>
-                <td>{{ $m->farmer->name }}</td>
-                <td>{{ $m->message }}</td>
-                <td>{{ $m->created_at }}</td>
+                <td>{{ $message->consumer?->name ?? 'Unknown consumer' }}</td>
+                <td>{{ $message->farmer?->name ?? 'Unknown farmer' }}</td>
+                <td>{{ $message->message }}</td>
+                <td>{{ $message->created_at }}</td>
             </tr>
-        @endforeach
+        @empty
+            <tr>
+                <td colspan="4">No messages yet.</td>
+            </tr>
+        @endforelse
     </table>
 
-    <a href="{{ route('admin.dashboard') }}">⬅ Back to Dashboard</a>
-<!-- Footer -->
-
-    @endsection
+    <a href="{{ route('admin.dashboard') }}">Back to Dashboard</a>
+@endsection

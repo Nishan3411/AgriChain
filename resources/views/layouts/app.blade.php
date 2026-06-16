@@ -2,19 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Agrichain</title>
+    <title>AgriChain</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <link rel="stylesheet" href="{{ asset('css/home.css') }}">
-
 </head>
 <body>
     @include('layouts.navbar')
 
-    @if (Request::is('/')) 
-        {{-- Home Page → full width --}}
+    @if (request()->routeIs('home'))
         @yield('content')
     @else
-        {{-- Other Pages → wrapped in container --}}
         <div class="container">
             @yield('content')
         </div>

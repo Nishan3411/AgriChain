@@ -9,14 +9,17 @@
             <th>Stage</th>
             <th>Date</th>
         </tr>
-        @foreach($order->tracking as $t)
+        @forelse($order->tracking as $trackingEntry)
             <tr>
-                <td>{{ ucfirst($t->stage) }}</td>
-                <td>{{ $t->date }}</td>
+                <td>{{ ucfirst($trackingEntry->stage) }}</td>
+                <td>{{ $trackingEntry->date }}</td>
             </tr>
-        @endforeach
+        @empty
+            <tr>
+                <td colspan="2">No tracking updates yet.</td>
+            </tr>
+        @endforelse
     </table>
 
-    <a href="{{ route('consumer.dashboard') }}">⬅ Back to Dashboard</a>
-
-    @endsection
+    <a href="{{ route('consumer.dashboard') }}">Back to Dashboard</a>
+@endsection
